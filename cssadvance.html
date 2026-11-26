@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Side Border Radius Example</title>
+<style>
+    /* side */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:purple;
+}
+container {
+    width: 300px;
+    height: 200px;
+    background-color:pink ;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    font-size: 20px;
+    text-align: center;
+}
+/*linear */
+box {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.gradient-top-bottom {
+    background: linear-gradient(to bottom, red, pink);
+}
+
+
+.gradient-left-right {
+    background: linear-gradient(to right, blue, green);
+}
+
+
+.gradient-diagonal{ 
+    background: linear-gradient(to bottom right, yellow, lightblue);
+}
+
+
+.gradient-multi {
+    background: linear-gradient(to right, orange, black, #f0c27b, #4b1248);
+}
+/* radial */
+.box {
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-align: center;
+}
+.gradient-default {
+        background: radial-gradient(circle, teal, lime, green);
+}
+
+.gradient-ellipse {
+        background: radial-gradient(ellipse at center, dark purple, dark blue);
+
+}
+.gradient-radius {
+        background: radial-gradient(circle closest-side, hot pink, beige);
+
+}
+.gradient-multi {
+        background: radial-gradient(circle, olive 0%, lavender 50%, salmon 100%);
+
+}
+ /*ellipsis  */
+ .main{
+height: 40px;
+width: 200px;
+border: 1px solid black;
+
+}
+
+p{
+overflow: hidden;
+text-overflow: ellipsis;
+white-space: nowrap;
+}
+/* translate */
+h2{
+  transition:transform 2s;
+  background-color: yellow;
+  height: 100px;
+  width: 300px;
+  }
+  
+  
+  
+  h2:hover{
+  transform: translate(100px,200px);
+  
+  }
+  /* rotate */
+  h2{
+transition:transform 2s;
+background-color: yellow;
+height: 100px;
+width: 300px;
+}
+
+  
+
+h2:hover{
+transform: rotate(380deg);
+
+}
+/* scale */
+div {
+margin: 150px;
+width: 200px;
+height: 100px;
+background-color: yellow;
+border: 1px solid black;
+transform: scale(2,3);
+}
+/* skew */
+div {
+    width: 300px;
+    height: 100px;
+    background-color: yellow;
+    border: 1px solid black;
+     transform: skew(20deg,10deg);
+  }
+  /* all property */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    height: 80%;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #4682b4;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+}
+
+.rotate {
+    transform: rotate(45deg);
+}
+
+.scale {
+    transform: scale(1.5);
+}
+
+.translate {
+    transform: translateX(50px) translateY(50px);
+}
+
+.skew {
+    transform: skewX(20deg) skewY(10deg);
+}
+
+.perspective {
+    transform: perspective(500px) rotateY(30deg) rotateX(20deg) translateZ(50px);
+}
+/* keyframes */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: #ff6347;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+    animation: rotateScale 4s infinite;
+}
+
+@keyframes rotateScale {
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+    50% {
+        transform: rotate(180deg) scale(1.5);
+    }
+    100% {
+        transform: rotate(360deg) scale(1);
+    }
+}
+/* image animation */
+.card{
+width: 200px;
+height: 250px;
+background-color: brown;
+}
+
+.overlay{
+height: 0;
+background-color: blue;
+width: 100%;
+transition: height 1s;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+
+.card:hover .overlay{
+height: 100%;
+}
+/* image animation absolute */
+.real-box{
+height: 300px;
+width: 250px;
+background-color: blue;
+position: relative;
+ 
+}
+
+.overlay{
+position: absolute;
+bottom: 0;
+top: 0;
+right: 0;
+background-color: #008CBA;
+overflow: hidden;
+width:0 ;
+height: 100%;
+transition: .5s ease;
+
+}
+
+p{
+padding: 8px;
+}
+
+.real-box:hover .overlay{
+width: 100%;
+}
+/* responsive design */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.header, .main, .footer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 10px;
+    padding: 20px;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+.header {
+    background-color: #4682b4;
+    color: #ffffff;
+}
+
+.main {
+    background-color: #ffffff;
+}
+
+.footer {
+    background-color: #4682b4;
+    color: #ffffff;
+}
+
+/* Media Query for devices with a max width of 768px */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .header, .main, .footer {
+        padding: 15px;
+    }
+}
+
+/* Media Query for devices with a max width of 480px */
+@media (max-width: 480px) {
+    .header, .main, .footer {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .header {
+        background-color: #ff6347;
+    }
+
+    .footer {
+        background-color: #ff6347;
+    }
+}
+/* grid layout */
+grid-container {
+display: grid;
+height: 400px;
+align-content: center;
+grid-template-columns: auto auto auto;
+gap: 10px;
+
+padding: 10px;
+}
+
+.grid-container > div {
+background-color: yellow;
+text-align: center;
+padding: 20px 0;
+font-size: 30px;
+}
+/* grid start */
+.box{
+
+height: 200px;
+width: 200px;
+border: 1px solid black;
+}
+
+.main{
+display: grid;
+grid-template-columns: auto auto auto;
+/* row-gap: 30px;
+column-gap: 50px; */
+/* gap: 50px; */
+justify-content: center;
+}
+
+.box:nth-child(1){
+grid-column-start: 1;
+grid-column-end: 4;
+width: 600px;
+}
+
+.box:nth-child(2){
+grid-row-start: 2;
+grid-row-end: 4;
+height: 500px;
+}
+
+.box:nth-child(5){
+grid-column-start: 2;
+grid-column-end: 4;
+width: 500px;
+}
+/* flip card */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.card {
+    width: 300px;
+    height: 400px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    position: relative;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+.card-front {
+    background-color:yellow;
+}
+
+.card-back {
+    background-color: pale green;
+    color: white;
+    transform: rotateY(180deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+</head>
+<body>
+<!-- side -->
+<div class="container">
+    Box with Side Border Radius
+</div>
+<!-- linear -->
+ <div class="box gradient-top-bottom">
+    Top to Bottom Gradient
+</div>
+
+<div class="box gradient-Right-left">
+    Right to left Gradient
+</div>
+
+<div class="box gradient-diagonal">
+    Diagonal Gradient
+</div>
+
+<div class="box gradient-multi">
+    Multiple Colors Gradient
+</div>
+<!-- radial -->
+ <div class="box gradient-default">
+    Default Radial Gradient
+</div>
+
+<div class="box gradient-ellipse">
+    Elliptical Radial Gradient
+</div>
+
+<div class="box gradient-radius">
+    Specific Radius Gradient
+</div>
+
+<div class="box gradient-multi">
+    Multi-color Radial Gradient
+</div>
+<!-- ellipsis -->
+ <div class="main">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+ Quis commodi, dicta modi vero fugit quos! Molestias beatae,
+laboriosam et ullam ratione omnis magni incidunt saepe repellendus,
+alias expedita tenetur sed?</p>
+</div>
+<!--translate  -->
+  <h2>s</h2>
+  <!-- rotate -->
+   <h2>s</h2>
+   <!-- scale -->
+    div>
+This div element is two times of its original width, and three times of its original height.
+</div>
+<!-- skew -->
+   <div>
+  This div element is skewed 20 degrees along the X-axis, and 10 degrees along the Y-axis.
+  </div>
+  <!-- all property -->
+   <div class="container">
+    <div class="box rotate">Rotate</div>
+    <div class="box scale">Scale</div>
+    <div class="box translate">Translate</div>
+    <div class="box skew">Skew</div>
+    <div class="box perspective">Perspective</div>
+</div>
+<!-- keyframes -->
+ <div class="box">Rotate & Scale</div>
+ <!-- image animation -->
+  <div class="card">
+
+<div class="overlay">
+
+hi! buddy
+
+</div>
+
+</div>
+<!-- image animation absolute -->
+ <div class="real-box">
+
+<div class="overlay">
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur iste consequatur nulla, nisi eos iusto sed id cum labore dolores nihil! Nostrum culpa in dicta earum possimus corrupti, harum itaque?</p>
+</div>
+
+</div>
+<!-- responsive design -->
+ <div class="container">
+    <div class="header">Header</div>
+    <div class="main">Main Content</div>
+    <div class="footer">Footer</div>
+</div>
+<!-- grid layout -->
+ <div class="grid-container">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+</div>
+<!-- grid start -->
+ <div class="main">
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+ 
+
+</div>
+<!-- flip card -->
+ <div class="card">
+    <div class="card-inner">
+        <div class="card-front">
+            <h3>Front Side</h3>
+            <p>This is the front of the card.</p>
+        </div>
+        <div class="card-back">
+            <h3>Back Side</h3>
+            <p>This is the back of the card with more details.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
